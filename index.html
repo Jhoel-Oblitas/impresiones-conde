@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Print Shop Orchestrator | Impresiones Conde</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="antialiased text-gray-700 bg-white" id="page-top">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur shadow-sm border-b border-gray-100" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#page-top" class="font-oswald text-2xl font-bold text-sky-500 tracking-wider uppercase">
+                    IMPRESIONES CONDE
+                </a>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 font-montserrat font-semibold text-sm">
+                    <a href="#about" class="text-gray-600 hover:text-sky-500 transition-colors uppercase">Información</a>
+                    <a href="#services" class="text-gray-600 hover:text-sky-500 transition-colors uppercase">Catálogo</a>
+                    <a href="#gallery" class="text-gray-600 hover:text-sky-500 transition-colors uppercase">Galería</a>
+                    <a href="#quote" class="text-gray-600 hover:text-sky-500 transition-colors uppercase">Cotización</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="relative h-screen min-h-[600px] flex items-center justify-center bg-cover bg-center" style="background-image: url('https://www.graficamasters.com.ar/wp-content/uploads/2017/01/fondo3.jpg');">
+        <div class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+            <h1 class="font-oswald text-5xl md:text-7xl lg:text-8xl text-white font-bold tracking-widest uppercase mb-6 shadow-sm">
+                Print Shop<br>Orchestrator
+            </h1>
+            <p class="font-montserrat text-lg md:text-2xl text-sky-400 font-light tracking-wider uppercase mb-10">
+                Automatización Gráfica & Imprenta Industrial
+            </p>
+            <a href="#services" class="inline-block font-montserrat font-medium text-sm md:text-base tracking-wider text-white bg-sky-500 px-10 py-5 uppercase transition hover:bg-sky-600 shadow-lg">
+                Ver Catálogo de Servicios
+            </a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative p-2 border border-gray-200 shadow-sm">
+                    <img src="https://rosariopulseras.com.ar/img/Servicios%20Graficos.png" alt="Máquina de Impresión" class="w-full h-auto">
+                    <div class="absolute inset-0 border border-white/50 m-4 pointer-events-none"></div>
+                </div>
+                <div>
+                    <h2 class="font-oswald text-3xl md:text-4xl font-bold text-gray-900 uppercase mb-4">Servicios Gráficos</h2>
+                    <div class="w-20 h-1 bg-sky-500 mb-8"></div>
+                    <p class="font-montserrat text-gray-600 leading-relaxed mb-8 text-lg">
+                        Somos líderes en la industria de la impresión gráfica, papelería comercial y gran formato. Nuestro sistema orquestador automatiza y sincroniza en tiempo real nuestras operaciones para brindarle la mejor calidad, logrando un rendimiento máximo.
+                    </p>
+                    <h3 class="font-oswald text-xl font-medium text-gray-900 uppercase mb-3">Detalles Técnicos (Core)</h3>
+                    <p class="font-montserrat text-gray-600 leading-relaxed">
+                        Procesamiento asíncrono inteligente para evitar cuellos de botella, sincronización continua con Odoo, y seguridad transaccional multinodo (ACID) que garantiza una altísima disponibilidad.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Menu Section -->
+    <section id="services" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-oswald text-3xl md:text-4xl font-bold text-gray-900 uppercase mb-4">Catálogo de Servicios</h2>
+                <div class="w-20 h-1 bg-sky-500 mx-auto mb-6"></div>
+                <p class="font-montserrat text-gray-500 max-w-2xl mx-auto text-lg">Explora nuestras soluciones. Selecciona tu servicio para cotizarlo en el módulo rápido.</p>
+            </div>
+
+            <!-- Contenedor del buscador estilo "alex" -->
+            <div class="max-w-xl mx-auto mb-16 relative">
+                <input type="text" class="w-full border-2 border-gray-300 rounded-full py-4 px-6 pr-12 font-montserrat text-gray-700 focus:outline-none focus:border-sky-500 transition-colors shadow-sm" placeholder="Buscar producto o servicio (ej. tarjetas, banners)...">
+                <i class="fa-solid fa-search absolute right-5 top-5 text-sky-500 text-lg"></i>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                <!-- Service Group 1 -->
+                <div>
+                    <h3 class="font-oswald text-2xl font-medium text-gray-800 uppercase mb-6 text-center md:text-left">Impresión Comercial</h3>
+                    <div class="border-t border-gray-300 mb-6 w-full h-[1px]"></div>
+                    
+                    <div class="group cursor-pointer border border-transparent hover:border-sky-200 p-5 rounded-lg transition-all hover:bg-white hover:shadow-md mb-4 relative overflow-hidden">
+                        <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-2 group-hover:border-sky-300 transition-colors">
+                            <h4 class="font-oswald text-xl font-medium text-gray-900 group-hover:text-sky-600 uppercase transition-colors">Impresión Estándar (Laser/Inkjet)</h4>
+                            <span class="font-oswald text-lg font-bold text-sky-500 bg-white px-2 -mt-6 relative">Bs 0.50</span>
+                        </div>
+                        <p class="font-montserrat text-sm text-gray-500">Impresión rápida en blanco y negro o color para documentos cotidianos, manuales y tesis.</p>
+                    </div>
+
+                    <div class="group cursor-pointer border border-transparent hover:border-sky-200 p-5 rounded-lg transition-all hover:bg-white hover:shadow-md mb-4 relative overflow-hidden">
+                        <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-2 group-hover:border-sky-300 transition-colors">
+                            <h4 class="font-oswald text-xl font-medium text-gray-900 group-hover:text-sky-600 uppercase transition-colors">Tarjetas de Presentación</h4>
+                            <span class="font-oswald text-lg font-bold text-sky-500 bg-white px-2 -mt-6 relative">Bs 30.00</span>
+                        </div>
+                        <p class="font-montserrat text-sm text-gray-500">Ciento de tarjetas full color, laminado mate o brillante en couché de 300g alta rigidez.</p>
+                    </div>
+
+                    <div class="group cursor-pointer border border-transparent hover:border-sky-200 p-5 rounded-lg transition-all hover:bg-white hover:shadow-md mb-4 relative overflow-hidden">
+                        <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-2 group-hover:border-sky-300 transition-colors">
+                            <h4 class="font-oswald text-xl font-medium text-gray-900 group-hover:text-sky-600 uppercase transition-colors">Encuadernación y Empastado</h4>
+                            <span class="font-oswald text-lg font-bold text-sky-500 bg-white px-2 -mt-6 relative">Bs 15.00</span>
+                        </div>
+                        <p class="font-montserrat text-sm text-gray-500">Anillados espiral, empastado de tesis (tapa dura con pan de oro) y térmico.</p>
+                    </div>
+                </div>
+
+                <!-- Service Group 2 -->
+                <div>
+                    <h3 class="font-oswald text-2xl font-medium text-gray-800 uppercase mb-6 text-center md:text-left">Gran Formato y Especiales</h3>
+                    <div class="border-t border-gray-300 mb-6 w-full h-[1px]"></div>
+                    
+                    <div class="group cursor-pointer border border-transparent hover:border-sky-200 p-5 rounded-lg transition-all hover:bg-white hover:shadow-md mb-4 relative overflow-hidden">
+                        <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-2 group-hover:border-sky-300 transition-colors">
+                            <h4 class="font-oswald text-xl font-medium text-gray-900 group-hover:text-sky-600 uppercase transition-colors">Gigantografías y Banners</h4>
+                            <span class="font-oswald text-lg font-bold text-sky-500 bg-white px-2 -mt-6 relative">Bs 45.00</span>
+                        </div>
+                        <p class="font-montserrat text-sm text-gray-500">Impresión por metro cuadrado en lona front, vinil adhesivo, microperforado de alta resolución.</p>
+                    </div>
+
+                    <div class="group cursor-pointer border border-transparent hover:border-sky-200 p-5 rounded-lg transition-all hover:bg-white hover:shadow-md mb-4 relative overflow-hidden">
+                        <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-2 group-hover:border-sky-300 transition-colors">
+                            <h4 class="font-oswald text-xl font-medium text-gray-900 group-hover:text-sky-600 uppercase transition-colors">Papelería Corporativa</h4>
+                            <span class="font-oswald text-lg font-bold text-sky-500 bg-white px-2 -mt-6 relative">Varios</span>
+                        </div>
+                        <p class="font-montserrat text-sm text-gray-500">Sobres, hojas membretadas, carpetas y folders corporativos troquelados y personalizados.</p>
+                    </div>
+
+                    <div class="group cursor-pointer border border-transparent hover:border-sky-200 p-5 rounded-lg transition-all hover:bg-white hover:shadow-md mb-4 relative overflow-hidden">
+                        <div class="flex justify-between items-end border-b border-gray-200 pb-2 mb-2 group-hover:border-sky-300 transition-colors">
+                            <h4 class="font-oswald text-xl font-medium text-gray-900 group-hover:text-sky-600 uppercase transition-colors">Plotter de Planos</h4>
+                            <span class="font-oswald text-lg font-bold text-sky-500 bg-white px-2 -mt-6 relative">Bs 8.00</span>
+                        </div>
+                        <p class="font-montserrat text-sm text-gray-500">Impresión de planos arquitectónicos (A1, A0) en papel bond, vegetal o poliéster.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-white relative">
+        <div class="absolute inset-0 bg-cover bg-fixed opacity-[0.03] pointer-events-none" style="background-image: url('https://images.unsplash.com/photo-1562664377-709f2c337eb2?q=80&w=1000');"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="font-oswald text-3xl md:text-4xl font-bold text-gray-900 uppercase mb-4">Galería de Productos</h2>
+                <div class="w-20 h-1 bg-sky-500 mx-auto mb-6"></div>
+                <p class="font-montserrat text-gray-500 text-lg">Explora las imágenes reales de nuestros productos y servicios organizados.</p>
+            </div>
+
+            <!-- Filtros estilo Isotope visuales -->
+            <div class="flex justify-center flex-wrap gap-4 mb-12 font-montserrat text-sm font-medium uppercase tracking-wider">
+                <span class="px-6 py-3 bg-sky-500 text-white cursor-pointer transition">Todos</span>
+                <span class="px-6 py-3 bg-gray-100 text-gray-600 hover:bg-gray-200 cursor-pointer transition">Papelería</span>
+                <span class="px-6 py-3 bg-gray-100 text-gray-600 hover:bg-gray-200 cursor-pointer transition">Gigantografías</span>
+                <span class="px-6 py-3 bg-gray-100 text-gray-600 hover:bg-gray-200 cursor-pointer transition">Merchandising</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-1">
+                <!-- Gallery Item 1 -->
+                <div class="relative group overflow-hidden bg-gray-100 aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?q=80&w=800&auto=format&fit=crop" alt="Papelería Corporativa" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <div class="text-center transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                            <h4 class="text-white font-oswald text-xl uppercase tracking-wider mb-2">Papelería Corporativa</h4>
+                            <div class="w-8 h-[2px] bg-sky-500 mx-auto"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="relative group overflow-hidden bg-gray-100 aspect-[4/3]">
+                    <img src="https://www.jumboprinters.com/files/subscribers/097b00d6-ff80-48ef-8681-e918e12f208d/sites/6e50785a-6b42-49dd-8f2f-a079a77bfc20/products/500d0000-568f-0050-86d7-08d9995dc6d1/tarjetas-de-visita-eco_large.png?stamp=637709447838359318" alt="Tarjetas de Presentación" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <div class="text-center transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                            <h4 class="text-white font-oswald text-xl uppercase tracking-wider mb-2">Tarjetas y Flyers</h4>
+                            <div class="w-8 h-[2px] bg-sky-500 mx-auto"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="relative group overflow-hidden bg-gray-100 aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?q=80&w=800&auto=format&fit=crop" alt="Impresión Gran Formato" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <div class="text-center transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                            <h4 class="text-white font-oswald text-xl uppercase tracking-wider mb-2">Gran Formato</h4>
+                            <div class="w-8 h-[2px] bg-sky-500 mx-auto"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="relative group overflow-hidden bg-gray-100 aspect-[4/3]">
+                    <img src="https://tecnographic.net/wp-content/uploads/2024/01/Que-es-la-encuadernacion-y-para-que-sirve.jpg" alt="Encuadernación" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <div class="text-center transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                            <h4 class="text-white font-oswald text-xl uppercase tracking-wider mb-2">Encuadernación</h4>
+                            <div class="w-8 h-[2px] bg-sky-500 mx-auto"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="relative group overflow-hidden bg-gray-100 aspect-[4/3]">
+                    <img src="https://www.rapidcc.es/wp-content/uploads/2024/01/IMPRESION-EDITORIAL-3-1.jpg" alt="Merchandising" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <div class="text-center transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                            <h4 class="text-white font-oswald text-xl uppercase tracking-wider mb-2">Revistas y Catálogos</h4>
+                            <div class="w-8 h-[2px] bg-sky-500 mx-auto"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="relative group overflow-hidden bg-gray-100 aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1512314889357-e157c22f938d?q=80&w=800&auto=format&fit=crop" alt="Agendas" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <div class="text-center transform translate-y-4 group-hover:translate-y-0 transition duration-300">
+                            <h4 class="text-white font-oswald text-xl uppercase tracking-wider mb-2">Agendas y Cuadernos</h4>
+                            <div class="w-8 h-[2px] bg-sky-500 mx-auto"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call Reservation Section -->
+    <div class="py-24 bg-gradient-to-b from-sky-500 to-sky-600 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="font-oswald text-3xl md:text-4xl text-white font-medium uppercase mb-4 tracking-wider">MÓDULO DE COTIZACIÓN - HU-05</h2>
+            <div class="w-16 h-[2px] bg-white mx-auto mb-6"></div>
+            <p class="font-montserrat text-white text-lg">Para cotizar automáticamente al instante comunícate al <strong>3295-0945</strong> o usa el formulario inferior.</p>
+        </div>
+    </div>
+
+    <!-- Contact / Quote Form Section -->
+    <section id="quote" class="py-24 bg-gray-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-oswald text-3xl font-bold text-gray-900 uppercase mb-4">Contactos & Cotización</h2>
+                <div class="w-20 h-1 bg-sky-500 mx-auto mb-4"></div>
+                <p class="font-montserrat text-gray-500">Selecciona y reserva tu artículo. Sistema asíncrono para baja latencia.</p>
+            </div>
+
+            <div class="bg-white p-8 md:p-12 shadow-sm border border-gray-200">
+                <form id="quote-form" class="space-y-8 font-montserrat">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <label class="block text-xs text-gray-500 uppercase tracking-wider mb-2 font-semibold">Nombre / Razón Social</label>
+                            <input type="text" id="clientName" required class="w-full border border-gray-300 p-3 focus:outline-none focus:border-sky-500 transition-colors" placeholder="Ej. Juan Pérez">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 uppercase tracking-wider mb-2 font-semibold">Cantidad de Impresiones</label>
+                            <input type="number" id="quantity" required min="1" class="w-full border border-gray-300 p-3 focus:outline-none focus:border-sky-500 transition-colors" placeholder="Ej. 100">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-xs text-gray-500 uppercase tracking-wider mb-2 font-semibold">Tipo de Servicio</label>
+                        <select id="serviceType" required class="w-full border border-gray-300 p-3 focus:outline-none focus:border-sky-500 transition-colors bg-white">
+                            <option value="" disabled selected>Seleccione un servicio...</option>
+                            <option value="standard">Impresión Estándar</option>
+                            <option value="cards">Tarjetas de Presentación</option>
+                            <option value="binding">Encuadernación</option>
+                            <option value="banners">Gigantografías</option>
+                            <option value="other">Otro (Papelería/Soporte)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs text-gray-500 uppercase tracking-wider mb-2 font-semibold">Documento a Procesar</label>
+                        <div class="border-2 border-dashed border-gray-300 p-8 text-center hover:border-sky-500 transition-colors group cursor-pointer relative bg-gray-50">
+                            <input type="file" id="fileUpload" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" required>
+                            <i class="fa-solid fa-cloud-arrow-up text-4xl text-gray-400 group-hover:text-sky-500 mb-3 transition-colors"></i>
+                            <p class="text-sm text-gray-600">Arraste su archivo aquí o haga clic para buscar</p>
+                            <p class="text-xs text-gray-400 mt-1">PDF, DOCX, PNG (Máx 50MB)</p>
+                            <p id="fileNameDisplay" class="text-sm font-bold text-sky-600 mt-3 hidden bg-white px-3 py-1 inline-block border border-sky-200 rounded"></p>
+                        </div>
+                    </div>
+
+                    <!-- Status -->
+                    <div id="statusIndicator" class="hidden items-center justify-center p-4 bg-sky-50 border border-sky-100">
+                        <i class="fa-solid fa-circle-notch fa-spin text-sky-500 mr-3 text-xl"></i>
+                        <span class="text-sm font-bold text-sky-800 uppercase tracking-wide">ESTADO: PROCESANDO...</span>
+                    </div>
+
+                    <!-- Alert -->
+                    <div id="successAlert" class="hidden p-6 bg-green-50 border border-green-200">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-check-circle text-green-500 text-xl mt-0.5 mr-3"></i>
+                            <div>
+                                <h3 class="text-sm font-bold text-green-800 uppercase tracking-wide">ESTADO: LISTO</h3>
+                                <div class="mt-2 text-sm text-green-700" id="successMessage"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="w-full bg-sky-500 text-white font-oswald text-lg uppercase tracking-wider py-4 hover:bg-sky-600 transition-colors shadow-md">
+                        ENVIAR ORDEN DE COTIZACIÓN
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="footer" class="bg-[#262626] pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <!-- Ubicacion -->
+                <div>
+                    <h3 class="font-oswald text-sky-500 text-lg uppercase tracking-wider mb-6">Ubicación</h3>
+                    <div class="font-montserrat">
+                        <span class="text-gray-500 text-xs font-bold uppercase tracking-wider mb-2 block">Dirección Principal</span>
+                        <p class="text-gray-300 text-base mb-1">4321 La Paz, El Alto,</p>
+                        <p class="text-gray-300 text-base">San Matias, CA 12345</p>
+                    </div>
+                </div>
+                <!-- Horarios -->
+                <div>
+                    <h3 class="font-oswald text-sky-500 text-lg uppercase tracking-wider mb-6">Horario de Atención</h3>
+                    <div class="font-montserrat">
+                        <span class="text-gray-500 text-xs font-bold uppercase tracking-wider mb-2 block">Lunes a Viernes</span>
+                        <p class="text-gray-300 text-base mb-4">09:00 AM - 11:00 PM</p>
+                        <span class="text-gray-500 text-xs font-bold uppercase tracking-wider mb-2 block">Sábado y Domingo</span>
+                        <p class="text-gray-300 text-base">11:00 AM - 02:00 PM</p>
+                    </div>
+                </div>
+                <!-- Contactos -->
+                <div>
+                    <h3 class="font-oswald text-sky-500 text-lg uppercase tracking-wider mb-6">Contactos e Información</h3>
+                    <div class="font-montserrat">
+                        <span class="text-gray-500 text-xs font-bold uppercase tracking-wider mb-2 block">Teléfonos</span>
+                        <p class="text-gray-300 text-base mb-4">+659 56783421</p>
+                        <span class="text-gray-500 text-xs font-bold uppercase tracking-wider mb-2 block">Email</span>
+                        <p class="text-gray-300 text-base">ventas@impresionesconde.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center font-montserrat pt-8 border-t border-gray-700 bg-gradient-to-b from-transparent to-[#1a1a1a]">
+                <div class="flex justify-center space-x-8 mb-6">
+                    <a href="#" class="text-white hover:text-gray-300 transition-colors"><i class="fa-brands fa-facebook-f text-2xl"></i></a>
+                    <a href="#" class="text-white hover:text-gray-300 transition-colors"><i class="fa-brands fa-twitter text-2xl"></i></a>
+                    <a href="#" class="text-white hover:text-gray-300 transition-colors"><i class="fa-brands fa-google-plus-g text-2xl"></i></a>
+                </div>
+                <p class="text-gray-400 text-sm mb-2">&copy; 2026 IMPRESIONES CONDE <a href="#" class="text-gray-200 hover:text-white transition">TIENDA, SUCURSAL</a></p>
+                <p class="text-gray-500 text-xs mt-4">
+                    <a href="./proyecto-integrador.pdf" target="_blank" class="hover:text-white transition-colors underline underline-offset-2">Ver Documentación Académica (ISO 25010/27001)</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
